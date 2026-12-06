@@ -7,6 +7,8 @@ to light and a castle multiball). Three more are planned.
 
 ## Download
 
+**How to Play (PDF):** [Nudge-How-to-Play.pdf](Nudge-How-to-Play.pdf) — one page covering the tables, controls and scoring.
+
 Get the latest build from the [Releases](../../releases) page:
 
 - **Linux** - AppImage (any distribution), `.deb` (Debian/Ubuntu), `.tar.gz`, or the `nudge-pinball` snap
