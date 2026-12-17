@@ -45,7 +45,7 @@ jobs:
           APPIMAGETOOL="$PWD/appimagetool" packaging/build_linux.sh "$VERSION"
           cp LICENSE NOTICE build/windows/
           (cd build/windows && zip -qr "../../dist/Nudge-$VERSION-windows-x86_64.zip" .)
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: packages
           path: dist/
